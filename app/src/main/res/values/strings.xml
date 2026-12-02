@@ -103,6 +103,7 @@
     <string name="email_label">Correo electrónico</string>
     <string name="email_hint">tu@email.com</string>
     <string name="account_creation">Crear cuenta</string>
+    <string name="usuario_registrado">!Hola, usuario registrado!</string>"
     <string name="nombre">Nombre</string>
     <string name="nombre_hint">Introduce tu nombre</string>
     <string name="apellidos">Apellidos</string>
