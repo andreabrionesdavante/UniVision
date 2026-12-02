@@ -1,6 +1,7 @@
 # UniVision
 
 #Acceso UniVisión
+
 En la primera pantalla se ha diseñado la interfaz de inicio de sesión y además va a presentar la aplicación. Está diseñada con LinearLayout dividida en varias secciones:
 
 - cabecera: Titulo de la aplicación
@@ -13,6 +14,7 @@ En la primera pantalla se ha diseñado la interfaz de inicio de sesión y ademá
 
 
 #Búsqueda de universidades
+
 Esta actividad está dividida en dos: una zona para explorar las universidades y otra para navegar dentro de la aplicación. Respecto a la primera, se compone de un LinearLayout con seis secciones:
 
 - cabecera: aquí se incluye el título y una frase indicando qué se hace en esta actividad junto a un ícono.
