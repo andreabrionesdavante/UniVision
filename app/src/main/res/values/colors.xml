@@ -15,6 +15,7 @@
     <color name="c_fondo_busqueda">#FFF1F5F9</color>
     <color name="c_fondo_universidades_resultantes">#FFF8FAFC</color>
     <color name="c_fondo_buscador">#FFE2E8F0</color>
+
     <color name="c_favorito_seleccionado">#FFE11D48</color>
     <color name="c_estrella">#FFF59E0B</color>
 </resources>
