@@ -1,8 +1,17 @@
 # UniVision
-En la primera pantalla se ha diseñado la interfaz de inicio de sesión
--Hay campos para introducir la contraseña y el email
--Te puedes o autentificar o crear una cuenta
+
+#Acceso UniVisión
+En la primera pantalla se ha diseñado la interfaz de inicio de sesión. Está diseñada con LinearLayout dividida en varias secciones:
+- cabecera: Titulo de la aplicación
+- imagen: Muestra una simple imagen para introducir la aplicación
+- Eslogan: Justo debajo de la imagen se muestra el eslogan de la aplicación (Encuentra tu universidad)
+- 2 campos: En estos campos que van acompañados de etiquetas descriptivas, el usuario va entrar con el correo y con una   contraseña. Hay una opción por si te has olvidado de la contraseña
+- Botón: Botón para iniciar sesion
+- Crear cuenta: En esta opción un nuevo usuario se puede registrar
 -Presenta la aplicacion
+
+
+
 #Búsqueda de universidades
 Esta actividad está dividida en dos: una zona para explorar las universidades y otra para navegar dentro de la aplicación. Respecto a la primera, se compone de un LinearLayout con seis secciones:
 - cabecera: aquí se incluye el título y una frase indicando qué se hace en esta actividad junto a un ícono.
