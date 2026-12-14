@@ -114,4 +114,114 @@
     <string name="registro">Registrarse</string>
     <string name="cuenta_existente">¿Ya tienes cuenta?</string>
 
+
+
+
+    <!-- Activity_main -->
+
+    <!-- Detalle del grado -->
+    <string name="titulo_detalle_grado">Detalle del grado</string>
+    <string name="lema_grado">TU FUTURO, EN CÓDIGO</string>
+    <string name="subtitulo_detalle_grado">Crea la tecnología que viene.</string>
+
+    <!-- Datos del grado -->
+    <string name="etiqueta_duracion">Duración</string>
+    <string name="valor_duracion">4 años</string>
+    <string name="etiqueta_creditos">Créditos</string>
+    <string name="valor_creditos">240 ECTS</string>
+    <string name="etiqueta_rama">Rama</string>
+    <string name="etiqueta_modalidad">Modalidad</string>
+    <string name="valor_modalidad">Presencial</string>
+
+    <!-- Nota de corte (detalle) -->
+    <string name="acceso_orientativo">Desde · acceso orientativo</string>
+    <string name="nota_corte_detalle">10,85</string>
+
+    <!-- Dónde estudiarlo -->
+    <string name="titulo_donde_estudiarlo">Dónde estudiarlo</string>
+    <string name="contador_universidades">2 universidades</string>
+
+    <!-- Universidad 1 (UPM) -->
+    <string name="siglas_upm">UPM</string>
+    <string name="nombre_upm">Politécnica de Madrid</string>
+    <string name="info_upm">Madrid · Pública</string>
+    <string name="nota_upm">11,60</string>
+
+    <!-- Universidad 2 (UPV) -->
+    <string name="siglas_upv">UPV</string>
+    <string name="nombre_upv">Politécnica de València</string>
+    <string name="info_upv">València · Pública</string>
+    <string name="nota_upv">10,85</string>
+
+    <!-- Botones detalle grado -->
+    <string name="boton_comparar_universidades">Comparar universidades</string>
+    <string name="boton_preguntar_estudiantes">Preguntar a estudiantes</string>
+
+
+
+
+
+    <!-- Activity_perfil -->
+
+    <!-- Pantalla de Perfil -->
+    <string name="titulo_mi_perfil">Mi perfil</string>
+    <string name="perfil_nombre_usuario">Lucía García Martín</string>
+    <string name="perfil_email_usuario">lucia.garcia@gmail.com</string>
+    <string name="perfil_curso_usuario">🎓 2.º de Bachillerato</string>
+    <string name="icono_editar_perfil">✎</string>
+
+    <!-- Intereses -->
+    <string name="titulo_mis_intereses">Mis intereses</string>
+    <string name="accion_editar">Editar</string>
+    <string name="interes_tecnologia">Tecnología</string>
+    <string name="interes_ia">Inteligencia artificial</string>
+
+    <!-- Favoritos -->
+    <string name="titulo_mis_favoritos">Mis favoritos</string>
+    <string name="contador_guardados">3 guardados</string>
+    <string name="favoritos_un_grado">1 grado</string>
+    <string name="favoritos_siglas_unis">UPM · UPV</string>
+
+    <!-- Configuración -->
+    <string name="titulo_configuracion">Configuración</string>
+    <string name="config_idioma">🌐  Idioma                              Español &gt;</string>
+    <string name="config_notificaciones">🔔  Notificaciones</string>
+    <string name="config_cambiar_contrasena">🔒  Cambiar contraseña              &gt;</string>
+    <string name="config_contacto">✉️  Contacto                            &gt;</string>
+    <string name="config_cerrar_sesion">↪  Cerrar sesión                      &gt;</string>
+
+    <!-- Menú inferior con iconos de texto -->
+    <string name="nav_icono_inicio">🏠\nInicio</string>
+    <string name="nav_icono_universidades">🏛\nUniversidades</string>
+    <string name="nav_icono_grados">🎓\nGrados</string>
+    <string name="nav_icono_perfil">👤\nPerfil</string>
+
+
+
+
+    <!-- Activity_comparador -->
+
+    <!-- Pantalla Comparador -->
+    <string name="icono_volver_flecha">←</string>
+    <string name="titulo_comparador">Comparador</string>
+
+    <!-- Tabla comparativa -->
+    <string name="cabecera_de_un_vistazo">De un vistazo</string>
+    <string name="fila_ubicacion">Ubicación</string>
+    <string name="fila_tipo">Tipo</string>
+    <string name="fila_valoracion">Valoración</string>
+    <string name="valoracion_upm">★ 4,5 / 5</string>
+    <string name="valoracion_upv">★ 4,6 / 5</string>
+    <string name="fila_num_grados">N.º de grados</string>
+    <string name="num_grados_upm">54</string>
+    <string name="num_grados_upv">42</string>
+    <string name="fila_nota_media">Nota de corte media</string>
+    <string name="nota_media_upm">10,72</string>
+    <string name="nota_media_upv">10,35</string>
+
+    <!-- Iconos del menú inferior (por separado) -->
+    <string name="emoji_inicio">🏠</string>
+    <string name="emoji_universidades">🏛</string>
+    <string name="emoji_grados">🎓</string>
+    <string name="emoji_perfil">👤</string>
 </resources>
