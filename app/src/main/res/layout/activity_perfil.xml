@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F5F6F8">
@@ -15,17 +16,17 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="UniVision"
+            android:text="@string/app_title"
             android:textColor="#2962FF"
-            android:textStyle="bold"/>
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Mi perfil"
+            android:text="@string/titulo_mi_perfil"
+            android:textColor="#1F2937"
             android:textSize="34sp"
-            android:textStyle="bold"
-            android:textColor="#1F2937"/>
+            android:textStyle="bold" />
 
         <!-- PERFIL -->
         <androidx.cardview.widget.CardView
@@ -57,7 +58,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Lucía García Martín"
+                        android:text="@string/perfil_nombre_usuario"
                         android:textColor="#1F2937"
                         android:textSize="22sp"
                         android:textStyle="bold" />
@@ -65,13 +66,13 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="lucia.garcia@gmail.com"
+                        android:text="@string/perfil_email_usuario"
                         android:textColor="#6B7280" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="🎓 2.º de Bachillerato"
+                        android:text="@string/perfil_curso_usuario"
                         android:textColor="#2962FF"
                         android:textStyle="bold" />
 
@@ -80,9 +81,9 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="✎"
+                    android:text="@string/icono_editar_perfil"
                     android:textColor="#2962FF"
-                    android:textSize="24sp"/>
+                    android:textSize="24sp" />
 
             </LinearLayout>
 
@@ -99,16 +100,16 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Mis intereses"
+                android:text="@string/titulo_mis_intereses"
                 android:textSize="18sp"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Editar"
+                android:text="@string/accion_editar"
                 android:textColor="#2962FF"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
         </LinearLayout>
 
@@ -121,28 +122,28 @@
             <Button
                 android:layout_width="wrap_content"
                 android:layout_height="40dp"
-                android:text="Tecnología"
+                android:backgroundTint="#DCE8FF"
+                android:text="@string/interes_tecnologia"
                 android:textAllCaps="false"
-                android:textColor="#2962FF"
-                android:backgroundTint="#DCE8FF"/>
+                android:textColor="#2962FF" />
 
             <Button
                 android:layout_width="wrap_content"
                 android:layout_height="40dp"
                 android:layout_marginStart="8dp"
-                android:text="Ingeniería"
+                android:backgroundTint="#DCE8FF"
+                android:text="@string/e_ingenieria"
                 android:textAllCaps="false"
-                android:textColor="#2962FF"
-                android:backgroundTint="#DCE8FF"/>
+                android:textColor="#2962FF" />
 
             <Button
                 android:layout_width="wrap_content"
                 android:layout_height="40dp"
                 android:layout_marginStart="8dp"
-                android:text="Inteligencia artificial"
+                android:backgroundTint="#DCE8FF"
+                android:text="@string/interes_ia"
                 android:textAllCaps="false"
-                android:textColor="#2962FF"
-                android:backgroundTint="#DCE8FF"/>
+                android:textColor="#2962FF" />
 
         </LinearLayout>
 
@@ -157,16 +158,16 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Mis favoritos"
+                android:text="@string/titulo_mis_favoritos"
                 android:textSize="18sp"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="3 guardados"
+                android:text="@string/contador_guardados"
                 android:textColor="#2962FF"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
         </LinearLayout>
 
@@ -179,8 +180,8 @@
             <androidx.cardview.widget.CardView
                 android:layout_width="0dp"
                 android:layout_height="100dp"
-                android:layout_weight="1"
                 android:layout_marginEnd="6dp"
+                android:layout_weight="1"
                 app:cardCornerRadius="16dp">
 
                 <LinearLayout
@@ -192,15 +193,15 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="1 grado"
-                        android:textColor="#6B7280"/>
+                        android:text="@string/favoritos_un_grado"
+                        android:textColor="#6B7280" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="15dp"
-                        android:text="Ingeniería Informática"
-                        android:textStyle="bold"/>
+                        android:text="@string/nombre_grado_resultante1"
+                        android:textStyle="bold" />
 
                 </LinearLayout>
 
@@ -209,8 +210,8 @@
             <androidx.cardview.widget.CardView
                 android:layout_width="0dp"
                 android:layout_height="100dp"
-                android:layout_weight="1"
                 android:layout_marginStart="6dp"
+                android:layout_weight="1"
                 app:cardCornerRadius="16dp">
 
                 <LinearLayout
@@ -222,15 +223,15 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="2 universidades"
-                        android:textColor="#6B7280"/>
+                        android:text="@string/contador_universidades"
+                        android:textColor="#6B7280" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="15dp"
-                        android:text="UPM · UPV"
-                        android:textStyle="bold"/>
+                        android:text="@string/favoritos_siglas_unis"
+                        android:textStyle="bold" />
                 </LinearLayout>
 
             </androidx.cardview.widget.CardView>
@@ -242,9 +243,9 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:text="Configuración"
+            android:text="@string/titulo_configuracion"
             android:textSize="18sp"
-            android:textStyle="bold"/>
+            android:textStyle="bold" />
 
         <androidx.cardview.widget.CardView
             android:layout_width="match_parent"
@@ -261,41 +262,41 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="18dp"
-                    android:text="🌐  Idioma                              Español >"
-                    android:textSize="16sp"/>
+                    android:text="@string/config_idioma"
+                    android:textSize="16sp" />
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="18dp"
-                    android:text="🔔  Notificaciones"
-                    android:textSize="16sp"/>
+                    android:text="@string/config_notificaciones"
+                    android:textSize="16sp" />
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="18dp"
-                    android:text="🔒  Cambiar contraseña              >"
-                    android:textSize="16sp"/>
+                    android:text="@string/config_cambiar_contrasena"
+                    android:textSize="16sp" />
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="18dp"
-                    android:text="✉️  Contacto                            >"
-                    android:textSize="16sp"/>
+                    android:text="@string/config_contacto"
+                    android:textSize="16sp" />
 
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#E5E7EB"/>
+                    android:background="#E5E7EB" />
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="18dp"
-                    android:text="↪  Cerrar sesión                      >"
-                    android:textSize="16sp"/>
+                    android:text="@string/config_cerrar_sesion"
+                    android:textSize="16sp" />
 
             </LinearLayout>
 
@@ -315,30 +316,30 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:gravity="center"
-                android:text="🏠&#10;Inicio"/>
+                android:text="@string/nav_icono_inicio" />
 
             <TextView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:gravity="center"
-                android:text="🏛&#10;Universidades"/>
+                android:text="@string/nav_icono_universidades" />
 
             <TextView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:gravity="center"
-                android:text="🎓&#10;Grados"/>
+                android:text="@string/nav_icono_grados" />
 
             <TextView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:gravity="center"
-                android:text="👤&#10;Perfil"
+                android:text="@string/nav_icono_perfil"
                 android:textColor="#2962FF"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
         </LinearLayout>
 
