@@ -60,7 +60,7 @@ Esta actividad tiene la misma estructura que la anterior: un ConstraintLayout co
 
 La barra de navegación es la misma, pero aquí el botón resaltado es Grados.
 
-#Detalle de universidad (detalle_de_universidad_activity.xml)
+#Detalle de universidad
 
 Esta actividad muestra la información completa de una universidad. Se compone de un ConstraintLayout con un NestedScrollView para el contenido y una barra de acciones fija abajo. Dentro del scroll hay un LinearLayout con las siguientes secciones:
 
