@@ -40,4 +40,34 @@ Esta actividad está dividida en dos: una zona para explorar las universidades y
 - cabecera: aquí se incluye el título y una frase indicando qué se hace en esta actividad junto a un ícono.
 - barra de búsqueda: se muestra una sección para introducir datos para la búsqueda, junto a un ícono para iniciar la búsqueda.
 - filtros de universidades: es una sección con botones para añadir filtros a la búsqueda antes de iniciarla.
-- resultados: contiene un título descriptivo y un
+- resultados: contiene un título descriptivo y, a la derecha, una opción para ordenar la lista con una flecha hacia abajo.
+- universidad resultante 1: tarjeta con la fotografía del campus, una etiqueta con el tipo de centro, un botón de favorito arriba a la derecha y, debajo, el nombre, la ciudad con un ícono de ubicación y la puntuación con una estrella.
+- universidad resultante 2: tarjeta con la misma estructura que la anterior, para mostrar otra universidad.
+- 
+Todo esto está dentro de un NestedScrollView para poder desplazarse por los resultados. La segunda zona es la navegación, una barra fija abajo con cuatro botones con ícono y texto: Inicio, Universidades (resaltado porque es donde estamos), Grados y Perfil.
+
+#Búsqueda de grados
+
+Esta actividad tiene la misma estructura que la anterior: un ConstraintLayout con un NestedScrollView para explorar y la barra de navegación abajo. Dentro del scroll hay un LinearLayout con las siguientes secciones:
+
+- cabecera: muestra el título ("Elige tu camino") y la frase "Descubre el grado ideal para ti" junto a un ícono de brújula.
+- barra de búsqueda: muestra el texto "¿Qué te gustaría estudiar?" con una lupa a la izquierda y un ícono de filtros a la derecha.
+- filtros por categoría: etiquetas organizadas con Flow para filtrar por rama: Ingeniería, Salud, Ciencias, Artes y Ciencias Sociales.
+- resultados: título descriptivo que encabeza la lista.
+- grado resultante 1: tarjeta con un ícono de código, el nombre con una flecha, la universidad, la categoría y la nota de corte.
+- grado resultante 2: tarjeta con un ícono de cerebro, el nombre con una flecha, la universidad, la categoría y la nota de corte.
+- grado resultante 3: tarjeta con un ícono de paleta, el nombre con una flecha, la universidad, la categoría y la nota de corte.
+
+La barra de navegación es la misma, pero aquí el botón resaltado es Grados.
+
+#Detalle de universidad (detalle_de_universidad_activity.xml)
+
+Esta actividad muestra la información completa de una universidad. Se compone de un ConstraintLayout con un NestedScrollView para el contenido y una barra de acciones fija abajo. Dentro del scroll hay un LinearLayout con las siguientes secciones:
+
+- campus: fotografía grande con una flecha para volver arriba a la izquierda, un botón de favorito arriba a la derecha y una etiqueta abajo con la zona del campus.
+- información general: el nombre de la universidad y, debajo, la ciudad y el tipo de centro separados por un punto.
+- estadísticas: tres datos con ícono, número y etiqueta: grados, valoración sobre 5 y facultades.
+- descripción: un título ("Un campus lleno de posibilidades") y un texto breve sobre la universidad.
+- opinión 1: avatar con iniciales, autor y grado, cinco estrellas y su comentario.
+- opinión 2: avatar con iniciales, autor y grado, cinco estrellas y su comentario.
+- barra de acciones: dos botones fijos abajo: "Web oficial", con un ícono de enlace, y "Ver grados", con una flecha.
