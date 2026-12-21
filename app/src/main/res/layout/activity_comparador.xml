@@ -1,398 +1,477 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F5F6F8">
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="16dp">
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toTopOf="@id/navegacion_principal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
 
-        <!-- CABECERA -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="horizontal">
+            android:orientation="vertical"
+            android:padding="16dp">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/icono_volver_flecha"
-                android:textColor="#2F63FF"
-                android:textSize="28sp" />
-
+            <!-- CABECERA -->
             <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="12dp"
-                android:orientation="vertical">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/app_title"
-                    android:textColor="#2F63FF"
-                    android:textStyle="bold" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/titulo_comparador"
-                    android:textColor="#1F2437"
-                    android:textSize="28sp"
-                    android:textStyle="bold" />
-
-            </LinearLayout>
-
-        </LinearLayout>
-
-        <!-- UNIVERSIDADES -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="30dp"
-            android:orientation="horizontal">
-
-            <!-- UPM -->
-            <androidx.cardview.widget.CardView
-                android:layout_width="0dp"
-                android:layout_height="230dp"
-                android:layout_marginEnd="8dp"
-                android:layout_weight="1"
-                app:cardCornerRadius="20dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical">
-
-                    <ImageView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:scaleType="centerCrop"
-                        android:src="@drawable/uni2" />
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="12dp">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/siglas_upm"
-                            android:textColor="#2F63FF"
-                            android:textSize="22sp"
-                            android:textStyle="bold" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/nombre_upm"
-                            android:textSize="16sp"
-                            android:textStyle="bold" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/e_ubicacion1"
-                            android:textColor="#6B7280"
-                            android:textSize="14sp" />
-
-                    </LinearLayout>
-
-                </LinearLayout>
-
-            </androidx.cardview.widget.CardView>
-
-            <!-- UPV -->
-            <androidx.cardview.widget.CardView
-                android:layout_width="0dp"
-                android:layout_height="230dp"
-                android:layout_marginStart="8dp"
-                android:layout_weight="1"
-                app:cardCornerRadius="20dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical">
-
-                    <ImageView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:scaleType="centerCrop"
-                        android:src="@drawable/uni1" />
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="12dp">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/siglas_upv"
-                            android:textColor="#2F63FF"
-                            android:textSize="22sp"
-                            android:textStyle="bold" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/nombre_upv"
-                            android:textSize="16sp"
-                            android:textStyle="bold" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="@string/e_ubicacion4"
-                            android:textColor="#6B7280"
-                            android:textSize="14sp" />
-
-                    </LinearLayout>
-
-                </LinearLayout>
-
-            </androidx.cardview.widget.CardView>
-
-        </LinearLayout>
-
-        <!-- TABLA -->
-        <androidx.cardview.widget.CardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="30dp"
-            app:cardCornerRadius="20dp">
-
-            <TableLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:stretchColumns="1,2">
-
-                <TableRow android:background="#DCE8FF">
-
-                    <TextView
-                        android:padding="14dp"
-                        android:text="@string/cabecera_de_un_vistazo"
-                        android:textColor="#2F63FF"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/siglas_upm"
-                        android:textColor="#2F63FF"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/siglas_upv"
-                        android:textColor="#2F63FF"
-                        android:textStyle="bold" />
-
-                </TableRow>
-
-                <TableRow>
-
-                    <TextView
-                        android:padding="14dp"
-                        android:text="@string/fila_ubicacion" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/e_ubicacion1"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/e_ubicacion4"
-                        android:textStyle="bold" />
-                </TableRow>
-
-                <TableRow>
-
-                    <TextView
-                        android:padding="14dp"
-                        android:text="@string/fila_tipo" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/e_publica"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/e_publica"
-                        android:textStyle="bold" />
-                </TableRow>
-
-                <TableRow>
-
-                    <TextView
-                        android:padding="14dp"
-                        android:text="@string/fila_valoracion" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/valoracion_upm"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/valoracion_upv"
-                        android:textStyle="bold" />
-                </TableRow>
-
-                <TableRow>
-
-                    <TextView
-                        android:padding="14dp"
-                        android:text="@string/fila_num_grados" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/num_grados_upm"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/num_grados_upv"
-                        android:textStyle="bold" />
-                </TableRow>
-
-                <TableRow android:background="#EEF3FB">
-
-                    <TextView
-                        android:padding="14dp"
-                        android:text="@string/fila_nota_media" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/nota_media_upm"
-                        android:textColor="#2F63FF"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:gravity="center"
-                        android:padding="14dp"
-                        android:text="@string/nota_media_upv"
-                        android:textColor="#2F63FF"
-                        android:textStyle="bold" />
-                </TableRow>
-
-            </TableLayout>
-
-        </androidx.cardview.widget.CardView>
-
-        <!-- AQUI PEGA EL MENU INFERIOR -->
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="80dp"
-            android:layout_marginTop="120dp"
-            android:background="#FFFFFF"
-            android:gravity="center"
-            android:orientation="horizontal"
-            android:weightSum="4">
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:gravity="center"
-                android:orientation="vertical">
+                android:orientation="horizontal">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="@string/emoji_inicio"
-                    android:textSize="20sp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/nav_inicio" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:gravity="center"
-                android:orientation="vertical">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/emoji_universidades"
-                    android:textSize="20sp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/nav_universidades"
+                    android:text="@string/icono_volver_flecha"
                     android:textColor="#2F63FF"
-                    android:textStyle="bold" />
+                    android:textSize="28sp" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/app_title"
+                        android:textColor="#2F63FF"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/titulo_comparador"
+                        android:textColor="#1F2437"
+                        android:textSize="28sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
             </LinearLayout>
 
+            <!-- UNIVERSIDADES -->
             <LinearLayout
-                android:layout_width="0dp"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:gravity="center"
-                android:orientation="vertical">
+                android:layout_marginTop="30dp"
+                android:orientation="horizontal">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/emoji_grados"
-                    android:textSize="20sp" />
+                <!-- UPM -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="0dp"
+                    android:layout_height="230dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    app:cardCornerRadius="20dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/nav_grados" />
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/uni2" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="12dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/siglas_upm"
+                                android:textColor="#2F63FF"
+                                android:textSize="22sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/nombre_upm"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/e_ubicacion1"
+                                android:textColor="#6B7280"
+                                android:textSize="14sp" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                <!-- UPV -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="0dp"
+                    android:layout_height="230dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    app:cardCornerRadius="20dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/uni1" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="12dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/siglas_upv"
+                                android:textColor="#2F63FF"
+                                android:textSize="22sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/nombre_upv"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/e_ubicacion4"
+                                android:textColor="#6B7280"
+                                android:textSize="14sp" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
             </LinearLayout>
 
-            <LinearLayout
-                android:layout_width="0dp"
+            <!-- TABLA -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:gravity="center"
-                android:orientation="vertical">
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="20dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
+                <TableLayout
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/emoji_perfil"
-                    android:textSize="20sp" />
+                    android:stretchColumns="1,2">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/texto" />
-            </LinearLayout>
+                    <TableRow android:background="#DCE8FF">
+
+                        <TextView
+                            android:padding="14dp"
+                            android:text="@string/cabecera_de_un_vistazo"
+                            android:textColor="#2F63FF"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/siglas_upm"
+                            android:textColor="#2F63FF"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/siglas_upv"
+                            android:textColor="#2F63FF"
+                            android:textStyle="bold" />
+
+                    </TableRow>
+
+                    <TableRow>
+
+                        <TextView
+                            android:padding="14dp"
+                            android:text="@string/fila_ubicacion" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/e_ubicacion1"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/e_ubicacion4"
+                            android:textStyle="bold" />
+                    </TableRow>
+
+                    <TableRow>
+
+                        <TextView
+                            android:padding="14dp"
+                            android:text="@string/fila_tipo" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/e_publica"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/e_publica"
+                            android:textStyle="bold" />
+                    </TableRow>
+
+                    <TableRow>
+
+                        <TextView
+                            android:padding="14dp"
+                            android:text="@string/fila_valoracion" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/valoracion_upm"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/valoracion_upv"
+                            android:textStyle="bold" />
+                    </TableRow>
+
+                    <TableRow>
+
+                        <TextView
+                            android:padding="14dp"
+                            android:text="@string/fila_num_grados" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/num_grados_upm"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/num_grados_upv"
+                            android:textStyle="bold" />
+                    </TableRow>
+
+                    <TableRow android:background="#EEF3FB">
+
+                        <TextView
+                            android:padding="14dp"
+                            android:text="@string/fila_nota_media" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/nota_media_upm"
+                            android:textColor="#2F63FF"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:gravity="center"
+                            android:padding="14dp"
+                            android:text="@string/nota_media_upv"
+                            android:textColor="#2F63FF"
+                            android:textStyle="bold" />
+                    </TableRow>
+
+                </TableLayout>
+
+            </androidx.cardview.widget.CardView>
 
         </LinearLayout>
 
+    </ScrollView>
+
+    <!-- MENU INFERIOR ACTUALIZADO -->
+    <LinearLayout
+        android:id="@+id/navegacion_principal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/c_fondo_universidades_resultantes"
+        android:orientation="horizontal"
+        android:paddingStart="10dp"
+        android:paddingTop="9dp"
+        android:paddingEnd="10dp"
+        android:paddingBottom="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!--Botón para ir al inicio-->
+        <LinearLayout
+            android:id="@+id/destino_inicio"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/indicador_inicio"
+                android:layout_width="52dp"
+                android:layout_height="28dp">
+
+                <ImageView
+                    android:id="@+id/ic_inicio"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_inicio"
+                    app:tint="@color/c_subtitulos2" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/e_inicio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_inicio"
+                android:textColor="@color/c_subtitulos2"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <!-- Botón para ir a Universidades (activo en esta sección)-->
+        <LinearLayout
+            android:id="@+id/destino_universidades"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/indicador_universidades"
+                android:layout_width="52dp"
+                android:layout_height="28dp"
+                android:background="@drawable/bg_indicador_activo">
+
+                <ImageView
+                    android:id="@+id/ic_universidades"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_universidades"
+                    app:tint="@color/c_iconos_etiquetas" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/e_universidades"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_universidades"
+                android:textColor="@color/c_iconos_etiquetas"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!--Botón para ir a Grados -->
+        <LinearLayout
+            android:id="@+id/destino_grados"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/indicador_grados"
+                android:layout_width="52dp"
+                android:layout_height="28dp">
+
+                <ImageView
+                    android:id="@+id/ic_grados"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_grados"
+                    app:tint="@color/c_subtitulos2" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/e_grados"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nav_grados"
+                android:textColor="@color/c_subtitulos2"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <!--Botón para ir a Perfil-->
+        <LinearLayout
+            android:id="@+id/destino_perfil"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/indicador_perfil"
+                android:layout_width="52dp"
+                android:layout_height="28dp">
+
+                <ImageView
+                    android:id="@+id/ic_perfil"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_perfil"
+                    app:tint="@color/c_subtitulos2" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/e_perfil"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/texto"
+                android:textColor="@color/c_subtitulos2"
+                android:textSize="10sp" />
+        </LinearLayout>
     </LinearLayout>
 
-</ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
