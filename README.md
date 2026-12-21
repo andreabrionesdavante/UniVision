@@ -1,4 +1,7 @@
+Somos Lucía Ruiz, Andrea Briones y Judith Barea
 # UniVision
+
+UniVision es una aplicación móvil, compatible con Android, diseñada por nuestro equipo para centralizar y facilitar la búsqueda de universidades y grados universitarios en España. Nuestra plataforma integra en un único lugar datos relevantes y actualizados como notas de corte, ramas de estudio, asignaturas, ubicación, enlaces oficiales, etc., junto a la opinión de estudiantes reales. Además, brinda una herramienta de comparación entre titulaciones y centros y un sistema de valoraciones. 
 
 #Acceso UniVisión
 
