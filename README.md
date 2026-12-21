@@ -46,7 +46,7 @@ Esta actividad está dividida en dos: una zona para explorar las universidades y
 - resultados: contiene un título descriptivo y, a la derecha, una opción para ordenar la lista con una flecha hacia abajo.
 - universidad resultante 1: tarjeta con la fotografía del campus, una etiqueta con el tipo de centro, un botón de favorito arriba a la derecha y, debajo, el nombre, la ciudad con un ícono de ubicación y la puntuación con una estrella.
 - universidad resultante 2: tarjeta con la misma estructura que la anterior, para mostrar otra universidad.
-- 
+  
 Todo esto está dentro de un NestedScrollView para poder desplazarse por los resultados. La segunda zona es la navegación, una barra fija abajo con cuatro botones con ícono y texto: Inicio, Universidades (resaltado porque es donde estamos), Grados y Perfil.
 
 #Búsqueda de grados
