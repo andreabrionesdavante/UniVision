@@ -80,37 +80,37 @@ Esta actividad muestra la información completa de una universidad. Se compone d
 
 Esta actividad muestra la información completa de un grado universitario. Se compone de un ConstraintLayout con un NestedScrollView para el contenido y la barra de navegación fija abajo. Dentro del scroll hay un LinearLayout con las siguientes secciones:
 
--cabecera: muestra el nombre de la aplicación y el título principal.
--presentación del grado: tarjeta destacada con el lema, el nombre del grado y una frase breve, junto a una fotografía de estudiantes a la derecha y un botón de favorito arriba.
--datos clave: fila con cuatro bloques informativos que indican la duración, los créditos, la rama y la modalidad.
--nota de corte: tarjeta destacada en azul claro que muestra Nota de corte, la etiqueta orientativa "Desde · acceso orientativo" y la calificación en grande a la derecha.
--dónde estudiarlo: encabezado con el título de la sección y el contador de resultados a la derecha.
--universidad 1: tarjeta con un recuadro con las siglas, el nombre, la ciudad y el tipo de centro separados por un punto  y su nota de corte a la derecha.
--universidad 2: tarjeta con un recuadro con las siglas, el nombre, la ciudad y el tipo de centro separados por un punto y su nota de corte a la derecha.
--botón de acción: botón principal azul con el texto "Comparar universidades", situado justo encima de la barra de navegación.
+- cabecera: muestra el nombre de la aplicación y el título principal.
+- presentación del grado: tarjeta destacada con el lema, el nombre del grado y una frase breve, junto a una fotografía de estudiantes a la derecha y un botón de favorito arriba.
+- datos clave: fila con cuatro bloques informativos que indican la duración, los créditos, la rama y la modalidad.
+- nota de corte: tarjeta destacada en azul claro que muestra Nota de corte, la etiqueta orientativa "Desde · acceso orientativo" y la calificación en grande a la derecha.
+- dónde estudiarlo: encabezado con el título de la sección y el contador de resultados a la derecha.
+- universidad 1: tarjeta con un recuadro con las siglas, el nombre, la ciudad y el tipo de centro separados por un punto  y su nota de corte a la derecha.
+- universidad 2: tarjeta con un recuadro con las siglas, el nombre, la ciudad y el tipo de centro separados por un punto y su nota de corte a la derecha.
+- botón de acción: botón principal azul con el texto "Comparar universidades", situado justo encima de la barra de navegación.
 
 
 #Mi perfil
 
 Esta actividad muestra la información personal y los ajustes del usuario. Se compone de un ConstraintLayout con un NestedScrollView para el contenido y la barra de navegación fija abajo. Dentro del scroll hay un LinearLayout con las siguientes secciones:
 
--cabecera: muestra el nombre de la aplicación y el título principal "Mi perfil".
--tarjeta de perfil: muestra la fotografía de la usuaria a la izquierda, su nombre completo, su correo electrónico , su curso actual junto a un ícono de birrete y un ícono de lápiz a la derecha para editar los datos.
--mis intereses: encabezado con el título de la sección y el botón "Editar" a la derecha, seguido de etiquetas en azul claro con sus áreas de interés .
--mis favoritos: encabezado con el título de la sección y el contador a la derecha, seguido de dos tarjetas lado a lado: una para los grados y otra para las universidade.
--configuración: título de la sección seguido de una tarjeta con las opciones de ajuste: idioma, notificaciones y cambio de contraseña.
+- cabecera: muestra el nombre de la aplicación y el título principal "Mi perfil".
+- tarjeta de perfil: muestra la fotografía de la usuaria a la izquierda, su nombre completo, su correo electrónico , su curso actual junto a un ícono de birrete y un ícono de lápiz a la derecha para editar los datos.
+- mis intereses: encabezado con el título de la sección y el botón "Editar" a la derecha, seguido de etiquetas en azul claro con sus áreas de interés .
+- mis favoritos: encabezado con el título de la sección y el contador a la derecha, seguido de dos tarjetas lado a lado: una para los grados y otra para las universidade.
+- configuración: título de la sección seguido de una tarjeta con las opciones de ajuste: idioma, notificaciones y cambio de contraseña.
 
 
 #Comparador
 
 Esta actividad permite comparar dos universidades lado a lado. Se compone de un ConstraintLayout con un NestedScrollView para el contenido y la barra de navegación fija abajo. Dentro del scroll hay un LinearLayout con las siguientes secciones:
 
--cabecera: incluye una flecha para volver a la izquierda, el nombre de la aplicación y el título principal "Comparador".
--tarjetas comparativas: dos tarjetas situadas en paralelo para cada universidad; la izquierda muestra la fotografía del campus, las siglas, el nombre y la ciudad, mientras que la derecha muestra su fotografía del campus, las siglas, el nombre  y la ciudad .
--tabla comparativa: cuadro con el encabezado en azul claro "De un vistazo", "UPM" y "UPV" seguido de cinco filas con los datos principales:
--Ubicación
--Tipo
--Valoración
--N.º de grados
--Nota de corte media
+- cabecera: incluye una flecha para volver a la izquierda, el nombre de la aplicación y el título principal "Comparador".
+- tarjetas comparativas: dos tarjetas situadas en paralelo para cada universidad; la izquierda muestra la fotografía del campus, las siglas, el nombre y la ciudad, mientras que la derecha muestra su fotografía del campus, las siglas, el nombre  y la ciudad .
+- tabla comparativa: cuadro con el encabezado en azul claro "De un vistazo", "UPM" y "UPV" seguido de cinco filas con los datos principales:
+- Ubicación
+- Tipo
+- Valoración
+- N.º de grados
+- Nota de corte media
 
