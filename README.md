@@ -77,6 +77,7 @@ Esta actividad muestra la información completa de una universidad. Se compone d
 
 
 #Detalle del grado
+
 Esta actividad muestra la información completa de un grado universitario. Se compone de un ConstraintLayout con un NestedScrollView para el contenido y la barra de navegación fija abajo. Dentro del scroll hay un LinearLayout con las siguientes secciones:
 
 -cabecera: muestra el nombre de la aplicación y el título principal.
@@ -90,6 +91,7 @@ Esta actividad muestra la información completa de un grado universitario. Se co
 
 
 #Mi perfil
+
 Esta actividad muestra la información personal y los ajustes del usuario. Se compone de un ConstraintLayout con un NestedScrollView para el contenido y la barra de navegación fija abajo. Dentro del scroll hay un LinearLayout con las siguientes secciones:
 
 -cabecera: muestra el nombre de la aplicación y el título principal "Mi perfil".
@@ -100,6 +102,7 @@ Esta actividad muestra la información personal y los ajustes del usuario. Se co
 
 
 #Comparador
+
 Esta actividad permite comparar dos universidades lado a lado. Se compone de un ConstraintLayout con un NestedScrollView para el contenido y la barra de navegación fija abajo. Dentro del scroll hay un LinearLayout con las siguientes secciones:
 
 -cabecera: incluye una flecha para volver a la izquierda, el nombre de la aplicación y el título principal "Comparador".
